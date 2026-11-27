@@ -131,3 +131,24 @@
   - Discover it：此次未在现行权益说明中看到购买保障或延保（Discover 曾于 2018 年取消过此类保障）。
   - Samsung Galaxy Card：未见可靠的电子产品购买保障说明，未写入比较。
   - 原版 Freedom / 已转 Unlimited：请查该卡当前 Guide to Benefits，未必与 Flex 相同。
+
+## 2026-11-27 复查（黑色星期五）
+- **Discover 2027 Q1：仍未公布。** earnrate 2026-11-17 仍写 “aren't in earnrate's data yet”；NerdWallet 分类页仍只列 2026；Doctor of Credit 无 Q1 2027 Discover 帖；Discover 官方日历页抓取时仍报错。未采用内容农场预测。
+  - https://earnrate.dev/quarterly/2027-q1
+  - https://www.nerdwallet.com/credit-cards/learn/current-credit-card-bonus-categories
+  - https://www.discover.com/credit-cards/cash-back/cashback-calendar.html
+- **Chase 2027 Q1：** 仍为超市（不含 Walmart/Target）+ Top Streaming Services；**12/15/2026 起可激活**。Chase 官网与 earnrate（11/17）仍未写明激活截止日。不把 AwardWallet 的 3/14 当作官方截止日。
+  - https://creditcards.chase.com/cash-back-credit-cards/freedom/flex
+  - https://earnrate.dev/quarterly/2027-q1
+- **Chase / Discover 2027 Q2：** Chase 官网 APR–JUN 2027 仍无类别名，激活起始 3/15/2027。早先 App 里出现与 Q1 相同类别的显示，未作为正式公布。
+- **原版 Freedom → Unlimited：** 通知称 **2026-11-20 前**自动转换（仅部分账户）。11/27 仍无发卡行面向所有持卡人的完成公告；收到通知且未改成 Flex 的账户应登录 Chase 确认是否已是 Unlimited。设置页可切换。
+  - https://www.doctorofcredit.com/chase-doing-automatic-product-change-for-some-original-freedom-cardholders-to-freedom-unlimited/
+- **七张卡常规倍率（自 2026-11-16）：** earnrate 变更日志至 2026-11-22 未记录 CSR、Flex、Venture、Hilton、Discover、Samsung 的赚取倍率变化。Flex 欢迎奖金 $250→$200 发生在 11/7，早于上次核查。
+  - https://earnrate.dev/changes
+- **假期优惠（定向/会变，须在自己的 App 确认）：**
+  - Amex Offers Best Buy：满 $250 返 $25，DoC 交易日历列至 **2026-12-31**，需登记；条款排除礼品卡等。https://www.doctorofcredit.com/amex-offers-best-buy-spend-250-get-25-statement-credit-3/  https://www.doctorofcredit.com/deal-calendar-full-list-deals-credit-card-bank-bonuses-expiry-dates/
+  - 仅 11/27 当天：Best Buy 门店 My Best Buy 会员可以 $60 买 $100 礼品卡（每人 1 张，每店至少 50 张）。https://www.doctorofcredit.com/best-buy-in-store-100-best-buy-giftcard-for-60-11-27-only/
+  - Amex Offers Amazon：满 $150 得 1,200 MR 积分，可做 3 次，交易日历至 12/5——适用于 Membership Rewards 卡，**不是** Hilton 白卡。同上交易日历。
+  - Chase Offers：核查日未见 DoC 报道的现行 Amazon / Macy's / Sephora / Best Buy 消费优惠。
+  - Rakuten Best Buy（2026-11-27 抓取）标题为最高 6%，分类比例不同（部分 6%，Black Friday Deals 档 1% 等），排除项仍多。https://www.rakuten.com/shop/bestbuy.com
+  - Capital One Shopping Best Buy 公开页（2026-11-27 抓取）仍为 0.5% Rewards（兑礼品卡）。https://capitaloneshopping.com/s/bestbuy.com/coupon
